@@ -1,0 +1,29 @@
+# Build artifacts
+DeviceRegistryApi/bin/
+DeviceRegistryApi/obj/
+DeviceRegistryApi/publish/
+
+# VS/IDE
+.vscode/
+*.user
+*.suo
+*.userprefs
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Packages
+**/packages/
+
+# Binaries
+*.dll
+*.exe
+*.pdb
+*.zip
+
+# Misc
+*.cache
+*.tmp
